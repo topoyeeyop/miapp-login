@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registrarse • Instagram</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+        body { background-color: #161d24; color: #ffffff; min-height: 100vh; display: flex; justify-content: center; align-items: center; }
+        .register-box { width: 100%; max-width: 360px; padding: 32px; background-color: #0b1014; border: 1px solid #262b31; border-radius: 16px; }
+        h2 { font-size: 20px; margin-bottom: 20px; text-align: center; }
+        input { width: 100%; padding: 14px; margin-bottom: 12px; background-color: #161d24; border: 1px solid #36414c; border-radius: 12px; color: #ffffff; font-size: 14px; outline: none; }
+        input:focus { border-color: #a8b5c2; }
+        button { width: 100%; padding: 13px; background-color: #0064e0; color: white; border: none; border-radius: 24px; font-size: 15px; font-weight: 600; cursor: pointer; margin-top: 8px; }
+        button:hover { background-color: #1b4b82; }
+        .back-link { display: block; text-align: center; margin-top: 20px; color: #5394ff; text-decoration: none; font-size: 14px; }
+        .back-link:hover { text-decoration: underline; }
+    </style>
+</head>
+<body>
+    <div class="register-box">
+        <h2>Crea tu cuenta en Instagram</h2>
+        <form action="/registro" method="POST">
+            <input type="text" name="usuario" placeholder="Elige un nombre de usuario" required>
+            <input type="password" name="password" placeholder="Crea una contraseña" required>
+            <button type="submit">Registrarse</button>
+        </form>
+        <a href="/" class="back-link">¿Ya tienes cuenta? Inicia sesión</a>
+    </div>
+</body>
+</html>
